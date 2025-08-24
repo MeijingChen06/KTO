@@ -1,0 +1,419 @@
+%% 
+%% Copyright 2019-2021 Elsevier Ltd
+%% It may be distributed under the conditions of the LaTeX Project Public
+%% License, either version 1.2 of this license or (at your option) any
+%% later version.  The latest version of this license is in
+%%    http://www.latex-project.org/lppl.txt
+
+%=====================一、文档类型设置   =====================
+\documentclass[a4paper]{cas-dc}  %dc含义是 double colomn 双栏，如果想用单栏，使用把dc修改为sc
+%\documentclass[a4paper]{cas-sc} 该命令实现论文单栏排版
+
+%=====================二、导入需要使用的包=====================
+\usepackage[authoryear]{natbib}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{bm}
+\usepackage{CJK}
+\usepackage{indentfirst}
+\usepackage{cases}
+\usepackage{ulem}
+\usepackage{url}
+\usepackage{caption}
+\usepackage{subfigure}
+\usepackage[ruled]{algorithm2e}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{ulem}
+\def\tsc#1{\csdef{#1}{\textsc{\lowercase{#1}}\xspace}}
+\tsc{WGM}
+\tsc{QE}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\usepackage{mhchem}
+\usepackage{textcomp}
+\usepackage{subcaption}
+%各种包服务于不同的功能，少了会报错，多了不要紧 最重要的是\usepackage{mhchem}包，提供规范的化学方程式编译，用于输出规范的化学方程式
+
+%=====================四、论文基本信息=====================
+\begin{document}
+\let\WriteBookmarks\relax
+\def\floatpagepagefraction{1}
+\def\textpagefraction{.001}
+\let\printorcid\relax
+
+%===============================================1.hightlight页的论文标题和作者
+\shorttitle{Low-temperature flux synthesis of potassium hexatitanate whiskers: growth mechanism and applications in high-temperature infrared thermal insulation} 
+\shortauthors{Meijing Chen, Guoliang Huang, Liangliang Tian, Fuqiang Zhai, Mingguang Wang, Jing Song, Ying Liu}  
+%===============================================2.论文首页的标题和作者
+\title [mode = title]{Low-temperature flux synthesis of potassium hexatitanate whiskers: growth mechanism and applications in high-temperature infrared thermal insulation}  
+\author[1,2]{Meijing Chen}[style=chinese]
+\credit{Conceptualization, Experiment, Formal analysis, Data Curation, Writing original manuscript}
+
+\author[1]{Guoliang Huang}[style=chinese]\cormark[1]
+\credit{Investigation, Validation, Formal analysis, Manuscript editing}
+
+
+\author[2]{Liangliang Tian}[style=chinese]\cormark[1]
+\credit{Funding acquisition, Validation, Formal analysis, Manuscript editing}
+
+\author[2]{Fuqiang Zhai}[style=chinese]
+\credit{Investigation, Validation, Supervision}
+
+\author[2]{Mingguang Wang}[style=chinese]
+\credit{Data Curation, Resources, Formal analysis}
+
+\author[2]{Jing Song}[style=chinese]
+\credit{Investigation, Validation, Resources}
+
+\author[1]{Ying Liu}[style=chinese]
+\credit{Validation, Formal analysis, Supervision, Manuscript editing}
+
+\address[1] {College of Materials Science and Engineering, Sichuan University, Chendu 610064, China}
+\address[2]{Research Institute for New Materials Technology, Chongqing University of Arts and Sciences, Chongqing, 402160, China}	
+
+\cortext[a]{Correspondence to: Guoliang Huang \url{hgl_sugar@163.com},  Liangliang Tian \url{tianll07@163.com}}
+
+
+%===============================================3.摘要
+
+
+%新
+\begin{abstract}
+   Potassium hexatitanate whiskers (PHWs, \ce{K2Ti6O13})are a promising functional material with high thermal insulation capacity. In this study, PHWs were successfully synthesized using the flux method at temperatures ranging from 725°C to 1100°C. The crystal growth mechanism of PHWs in the \ce{KCl} flux follows a series-parallel pattern. The synthesized PHWs have a near-infrared reflectivity (NIR) exceeding 95\%, and the cause of high reflectivity was theoretically analyzed based on the Kubelka-Munk equation. The high temperature stability of near-infrared reflectivity and the thermal stability of the PHWs were further assessed using TG-DSC, XRD, SEM, and UV-VIS-NIR analysis. It was found that PHWs prepared at 800°C begin to decompose into \ce{TiO2} at approximately 1375°C. Nevertheless, the near-infrared reflectivity remains stable even after heat treatment. Additionally, PHWs were prepared as a composite thermal insulating coating, showing thermal conductivity between 0.177 and 0.569 W/(m·K) across the temperature range of 200°C to 900°C. The temperature difference between the hot and cold surfaces of the composite coating was significantly greater compared to the control groups at various temperatures, with a $p$-value of less than 0.01 in the paired t-test. This result demonstrates the great application potential of PHWs as a high-temperature near-infrared thermal insulation material.
+    
+       
+\end{abstract}
+
+
+% Use if graphical abstract is present
+%\begin{graphicalabstract}
+%\includegraphics{}
+%\end{graphicalabstract}
+
+%===============================================4.Research highlights
+\begin{highlights}
+	\item Potassium hexatitanate whiskers (PHWs, \ce{K2Ti6O13}) were synthesized via the flux method within a wide temperature range of 725-1100°C.
+	\item The study examined the high temperature stability of near- infrared reflectivity and the thermal stability of PHWs.
+	\item The growth of PHWs in KCl flux, conforming to a series-parallel mechanism, was theoretically analyzed alongside the underlying cause for their high near-infrared reflectivity.
+   \item The thermal insulation effect of PHWs was statistically confirmed by pairwise T-test in high temperature infrared coating.
+\end{highlights}
+
+
+
+
+
+
+
+%===============================================5.关键词，使用\sep 命令分割
+\begin{keywords}	
+	Potassium Hexatitanate Whisker \sep Crystal Growth \sep Thermal Stability \sep Thermal Insulation Coating
+\end{keywords}
+\maketitle
+
+%I’m writing a paper on Low-temperature flux synthesis of potassium hexatitanate whiskers: growth mechanism and applications in high-temperature infrared thermal insulation,  for a leading  Ceramics International journal. What I tried to say in the following section is [xxx]. Please rephrase it for clarity, coherence and conciseness, ensuring each paragraph flows into the next. Remove jargon. Use a professional tone.
+%=====================五、论文写作=====================
+\section{Introduction}
+Potassium titanate (\ce{K2O}$\cdot$n\ce{TiO2}, where n = 2, 4, 6, 8) is a promising functional material with diverse applications~\cite{NingzhongBao:2004:ACS,LiJiea:2010:RM}, including energy storage~\cite{LiJiabao:2023:JCIS,Dong:2017:ACSN}, friction materials~\cite{XieGY:2011:CST,XuefengZhang:2019:CCL,LiYuan:2019:CEJ}, photocatalysts~\cite{JAmala:2023:AN,Shen:Weihua:2011:JC,Shahid:2014:JES}, and whisker-reinforced plastics~\cite{SCTjong:1998:P,Gorshkov:2018:JCM}. Among these, potassium hexatitanate stands out due to its tunnel structure, where potassium ions are centrally located within tunnels surrounded by \ce{TiO6} octahedra~\cite{Siddiqui:2012:ASS}. This unique arrangement isolates the ions from the external environment, leading to high thermal and chemical stability. Consequently, it is suitable for high-temperature applications~\cite{LiuGuoyi:2018:Nano}. Additionally, potassium hexatitanate exhibits high near-infrared reflectivity(NIR) and low thermal conductivity, positioning it as an effective infrared reflective material for thermal insulation~\cite{XiaotongJin:2019:CI}. Thus, potassium hexatitanate is considered a potential material for high-temperature insulation.
+\par Common methods for synthesizing potassium hexatitanate whiskers (PHWs, \ce{K2Ti6O13}) include sintering~\cite{ZhangZilu:2024:CI}, the flux method~\cite{Sanchez:2008:JACS}, and hydrothermal processes~\cite{WangJu:2009:RM}. The sintering method involves solid-state reactions between \ce{K2CO3} and \ce{TiO2} at high temperatures, often yielding products with poor crystallinity and dispersibility~\cite{LiYang:2016:CI}. Although the hydrothermal method can produce high-quality \ce{K2Ti6O13} whiskers, it requires high pressure, complex operations, and incurs significant costs~\cite{LiDongxue:2017:CI}. In contrast, the flux method offers a more efficient approach, using a flux to enhance mass and heat transfer during the reaction. This method allows the production of well-dispersed \ce{K2Ti6O13} whiskers with controlled size and crystallinity at lower temperatures~\cite{WangJia:2019:JMS}. Consequently, the flux method not only enables the reproducible and scalable production of high-quality \ce{K2Ti6O13} whiskers at lower temperatures but also facilitates the study of whisker growth mechanisms in the presence of flux, which is crucial for controlling whisker size and morphology in various applications.
+
+\par Given its ability to control crystal morphology and size at lower temperatures, the flux method has been widely applied in synthesizing various inorganic crystal materials such as \ce{Na2Ti6O13}~\cite{ZhangXiaYu:2013:AMR}, mullite~\cite{LiuDazhao:2023:CI}, and \ce{TiO2}~\cite{XiaoMu:2020:AC}. For example, P.Ponce-Peña et al.~\cite{Ponce:2015:CI} synthesized \ce{K2Ti6O13} whiskers with lengths of 12-35 $\mu m$ at 900-1000°C using the flux method. Tomas et al.~\cite{Sanchez:2008:JACS} used \ce{KNO3} and \ce{KOH} as fluxes at 1100°C to synthesize \ce{K2Ti6O13} and investigated its formation mechanism. Xu et al. synthesized \ce{K2Ti6O13} nanobelts using \ce{KCl} as a flux at 850°C, attributing the one-dimensional growth mechanism to the oriented attachment mechanism~\cite{XuLianqiang:2010:MC}. However, research on synthesizing \ce{K2Ti6O13} whiskers below 800°C via the flux method is limited, and the crystal growth mechanism of \ce{K2Ti6O13} whiskers in \ce{KCl} flux remains unclear. Additionally, while the synthesis temperature significantly influences the whiskers' microstructure and properties, the thermal performance of low-temperature synthesized whiskers has not been widely investigated. Thermal stability, one of the most critical properties of \ce{K2Ti6O13} whiskers, remains underexplored, especially in their application as high-temperature insulation coatings, with limited statistical analysis available.
+
+\par In this study, high-crystallinity, thermally stable, and well-dispersed \ce{K2Ti6O13} whiskers at 725°C were successfully synthesized  using the flux method. We examined the effects of calcination temperature on the phase composition and morphology of the products. Additionally, we investigated the whisker crystal growth mechanism in the \ce{KCl} flux. Thermal stability was assessed using thermogravimetric-differential scanning calorimetry (TG-DSC). The near-infrared reflectivity~(NIR) of both the as-prepared and thermally treated samples was measured and analyzed. Furthermore, the potential application of these whiskers in high-temperature insulation coatings was evaluated using plate thermal conductivity method and statistical analysis.
+
+\begin{figure*}[pos=h!]
+	\centering
+	\includegraphics[width=0.95\textwidth]{img/coating}
+	\caption{Process flow diagram for the preparation of PHWs composite coating.}\label{fig:coating}
+\end{figure*}
+
+
+\section{Materials and Methods}\label{sec:materials}
+\subsection{Materials}
+The following chemicals were used in the synthesis process: Titanium dioxide (\ce{TiO2}, chemically pure), potassium chloride (\ce{KCl}, analytically pure), and polyvinyl alcohol (PVC, analytical grade), all sourced from Sinopharm Chemical Reagent Co., Ltd., China. Additionally, silver nitrate (\ce{AgNO3}, analytically pure), was obtained from the same supplier. Potassium carbonate (\ce{K2CO3}, analytical grade) was provided by Macklin Biochemical Technology Co., Ltd, China, while anhydrous ethanol (\ce{C2H6O}, analytical grade) was sourced from Yasheng Chemical Co., LTD, Jiangsu, China. A lab-made corundum plate and silica sol (Jieyang New Materials, Henan, China) were also utilized in the experimental procedure.
+
+\subsection{Preparation Process of PHWs}
+The synthesis began by mixing potassium carbonate (\ce{K2CO3}) and titanium dioxide (\ce{TiO2}) in a molar ratio of 1:5.5 with potassium chloride (\ce{KCl}) as a flux. The amount of \ce{KCl} was equal to the total molar amount of the reactants. The mixture was then ball-milled with ethanol for 6 hours using a YXQM-4L model ball mill (Changsha Miqi Instrument Equipment Co., Ltd, China). After milling, the mixture was dried in an electric oven (DHG-9075A, Shanghai Yiheng Science Instrument Co., Ltd) at 50 \textdegree C for 12 hours.
+
+The dried mixture was placed in an alumina crucible, covered with an alumina lid, and calcined in a muffle furnace at temperatures ranging from 600°C to 1100°C for a specific duration. After the calcination process, the material was allowed to cool naturally to room temperature. The resulting product was then rinsed with deionized water to remove any residual \ce{KCl}, which was confirmed using a silver nitrate (\ce{AgNO3}) solution. Finally, the product was dried in an oven at 100°C for 10 hours.
+
+A thermal stability assessment was subsequently performed by subjecting the PHWs prepared at 800°C to temperatures of 1100°C, 1200°C, 1300°C, and 1400°C in a muffle furnace, maintaining each temperature for 2 hours.
+
+
+\subsection{Preparation of PHWs Coating}
+The process for preparing the potassium hexatitanate whiskers(PHWs) insulation coating is illustrated in Fig.~\ref{fig:coating}. A mixture of 3 g of PHWs, 10 g of silica sol, and 20 g of polyvinyl alcohol was thoroughly blended using a paint mixer. The resulting coating mixture was then applied to one side of a corundum board using a brush, achieving a coating thickness of approximately 500 µm. For comparison, control samples were samples without PHWs coating and samples without coating. There parallel samples were prepared and tested at each temperature point.
+
+
+\subsection{Characterizations}
+The crystalline phase and morphology of the samples were characterized using X-ray diffraction (XRD, X’Pert Pro MPD, Philips, Netherlands) and scanning electron microscopy (FESEM, Nova400 NanoSEM, FEI Company, USA), respectively. Thermogravimetry and differential scanning calorimetry (TG-DSC,STA 449C, Netzsch, Germany) analysis of the raw materials and the prepared PHWs were performed at 10°C /min in air from 25 to 1000°C and from 25 to 1400°C, respectively. Reflectivity measurements of PHWs and heat-treated PHWs were performed across the 250 to 2500 nm wavelength range using a UV–VIS-NIR spectrophotometer (U-4100, HITACHI, Japan). Finally, the thermal insulation performance of the coatings was evaluated through the plate thermal conductivity method (DRS-III High Temperature Thermal Conductivity Test Instrument, China).
+
+
+\section{Results and discussion}
+\begin{figure*}[pos=h!]
+	\centering
+	\subfigure[]{\label{fig:TGDSC1}\includegraphics[width=0.495\textwidth]{img/TGDSC1}}
+	\subfigure[]{\label{fig:XRDTep}\includegraphics[width=0.495\textwidth]{img/XRDTep}}
+	\caption{(a)The TG-DSC curve of the raw materials. (b)XRD patterns of products obtained at different calcination temperatures.}
+\end{figure*}
+%\subfigure[]{\label{fig:TGDSC2}\includegraphics[scale=1]{img/TGDSC2}}
+%\begin{figure}
+%	\centering
+%	\includegraphics[width=1\linewidth]{img/XRDTep}
+%	\caption{XRD patterns of products obtained at different calcination temperature.}\label{fig:XRDTep}
+%\end{figure}
+\begin{figure*}[pos=h!]
+	\centering
+	\includegraphics[width=\linewidth]{img/SEM1}
+	\caption{SEM images of products obtained at various calcination temperatures, (a) 600°C, (b) 700°C, (c) 800°C, (d) 900°C, (e) 1000°C and (f) 1100°C.}\label{fig:SEM1}
+\end{figure*}
+\subsection{The effect of calcination temperature}
+%从扫描量热仪（DSC）的吸热峰判断生成过程
+The results of TG-DSC of the mixed raw materials heated in air from room temperature to 1000°C at a rate of 10°C/min are presented in Fig.~\ref{fig:TGDSC1}. The observed reduction in mass and the presence of an endothermic peak between 100-200°C are primarily attributed to the dehydration process occurring within the system. An exothermic peak around 525°C is likely due to the decomposition of \ce{K2CO3} into \ce{CO2} and \ce{K2O}~\cite{MinghaoLi:2020:Aus}. According to the Factsage software, the eutectic temperature of the \ce{KCl-K2CO3} binary system was determined to be 631°C. The endothermic peak at approximately 620°C is ascribed to the formation of a low eutectic compound resulting from the melting of \ce{KCl} with the remaining \ce{K2CO3}. The prominent endothermic peak observed at 773°C corresponds to the generation of \ce{K2Ti6O13}. This process is accompanied by a significant mass loss of 40.7\%, primarily attributed to the elimination of \ce{CO2} during the formation of \ce{K2Ti6O13} and volatilization of the flux \ce{KCl}. These observations suggest that the optimal synthesis temperature for \ce{K2Ti6O13} lies between 700-800°C.
+	
+
+
+
+%从X射线衍射（XRD）图谱考察生成过程
+The XRD patterns of the obtained samples are presented in Fig.~\ref{fig:XRDTep}. \ce{K2Ti6O13} phase was not observed in the powders calcined at 600-700°C for 2 h, whereas the phases of \ce{TiO2} phases were detected, indicating that \ce{K2Ti6O13} phase was not generated. However, at temperatures ranging from 800 to 1100°C, the diffraction peaks closely matched those of \ce{K2Ti6O13} (JCPDS No. 74-0275), with \ce{TiO2} phases also discernible, confirming the successful synthesis of \ce{K2Ti6O13} within this temperature range. The crystal lattice parameters for \ce{K2Ti6O13} were calculated as a=15.5820 Å, b=3.8200 Å, and c=9.1120 Å. This suggests that the initial formation of \ce{K2Ti6O13} occurs between 700-800°C, consistent with the prominent endothermic peak observed on the DSC curve, as shown in Fig.~\ref{fig:TGDSC1}.
+
+
+
+%从扫描电子显微镜（SEM）考察生成过程
+The SEM images of the samples calcined at 600-1100°C for 2 h are shown in Fig.~\ref{fig:SEM1}. The agglomerated flakes in Fig.~\ref{fig:SEM1} (a)-(b) indicate insufficient reaction at 600-700°C, consistent with the XRD results. At 800°C and 900°C, a large number of whiskers with lengths of 0.3-3 $\mu$m and diameters of 50-200 nm can be clearly seen appearing in bundles, as shown in Fig.~\ref{fig:SEM1} (c)-(d). With the temperature increasing, whiskers persist in developing and growing at 1000-1100°C, as illustrated in Fig.~\ref{fig:SEM1}(e)-(f). Whiskers obtained at 1100°C with lengths of 3-10 $\mu$m and diameters of 150-400 nm are present in Fig.~\ref{fig:SEM1}(f). Hence, \ce{K2Ti6O13} whiskers could be synthesized in a wide temperature range from 800 to 1100°C.
+
+
+
+\begin{figure*}[pos=h!]
+	\centering
+	\includegraphics[width=0.98\linewidth]{img/growth.png}
+	\caption{Crystal growth mechanism of potassium hexatitanate whiskers in KCl flux.}:\label{fig:growth}%(a)原料混合，(b)碳酸钾分解，(c)KCl熔融，(d)独立生长小单元，(e)六钛酸钾析出，(f)六钛酸钾晶须成束状，(g)六钛酸钾串-并联生长，(h)六钛酸钾}\label{fig:growth}
+	\end{figure*}
+\subsection{The growth mechanism of PHWs whiskers}
+\begin{figure}[pos=h!]
+	\centering
+	\includegraphics[scale=1]{img/XRDTep2.png}
+	\caption{ XRD patterns of potassium hexatitanate in the temperature range of formation.}\label{fig:XRDTep2}
+\end{figure}
+
+\begin{figure*}[pos=h!]
+	\centering
+	\includegraphics[width=\linewidth]{img/SEM2.png}
+	\caption{SEM images of potassium hexatitanate in the temperature range of formation. The orange dotted boxes respectively represent the growth of PHWs (a) in bundles, (b) parallel, and (c) series.}\label{fig:SEM2}
+\end{figure*}
+
+%形成过程的理论分析：KCl熔融中KTO晶须的形成的三个阶段
+
+%根据上述X射线衍射和电子显微分析，以及晶体形成理论，KCl熔融中KTO晶须的形成过程可以分为三个阶段：孕育阶段、扩散反应阶段、蠕变解体阶段。如图~\ref{fig:noname}所示，可以提出PHWs解体生长机制。随着煅烧温度的升高，K2O颗粒（K2CO3的溶剂）溶解到熔融KCl中，然后与熔融KCl共同形成液相基体。然而，TiO2在熔融碱金属氯化物中不溶。在液相的质量传递下，[K]和[O]原子随后在特定方向上展现出明显的扩散速率，汇聚到由KCl作为模板在熔盐中形成的分散TiO2片状颗粒上，并包裹TiO2。由于液相的收缩和固液两相表面能的驱动力，混合粉末逐渐收缩形成许多球状聚集体。从那时起，钛酸钾晶核在相对较短的时间内相继生成，球状颗粒作为生长单位，每个薄片充当小单位。同时，剩余的反应组分通过熔盐进行均匀扩散到晶核中。一旦熔盐与钛酸钾过饱和，晶体的沉淀就开始。由于晶体的不同晶面具有相对特定的表面能，熔盐对晶体表面的不同潮湿程度和晶粒的各向异性生长，晶体进一步生长成钛酸钾晶须。针状钛酸钾最初成束生长。随着进一步加热，晶体的生长随即遵循串并行生长机制。更准确地说，两个或多个PHWs晶须的串行或并行生长导致晶体的空间位移和晶体学取向的不一致，因此必须通过离子的快速扩散有效调整空间取向和晶体学取向，以消除由空间位移引起的生长步骤和弯曲。最终，获得整体晶体学的柱状晶须。当晶须的生长受到有限空间的限制时，界面附近将产生显著的生长应力。在这种应力下，捆绑晶须将解体为单个晶须。
+According to the above TG-DSC, XRD and SEM analyses, The reaction equation for \ce{K2Ti6O13} synthesized using this method is as follows: 
+\begin{eqnarray}
+	\ce{K2CO3}+6\ce{TiO2} \rightarrow \ce{K2Ti6O13}+\ce{CO2}(\ce{g})
+\end{eqnarray}
+\par Combined with crystal formation theory, the process of formation of PHWs in molten \ce{KCl} can be divided into three stages: inoculation and diffusion, nucleation and precipitation, series-parallel growth. The growth mechanism of PHWs can be proposed as shown in Fig.~\ref{fig:growth}. 
+\par As the calcining temperature increasing, \ce{K2O} particles~(Fig.~\ref{fig:growth}(b)) which are the resolvent of \ce{K2CO3}~(Fig.~\ref{fig:growth}(a)) dissolved into the molten \ce{KCl} , and then comprised liquid phase matrix with molten \ce{KCl}~(Fig.~\ref{fig:growth}(c)). However, \ce{TiO2} is not soluble in molten alkali chlorides~\cite{Francesca:2010:JECS}. Under the mass transfer of liquid phase, the [K] and [O] atoms subsequently exhibit distinct diffusion rates in a specific direction, converging towards the dispersed \ce{TiO2} particles and wrap \ce{TiO2}. Due to shrinkage of the liquid phase and driving force by surface energy of solid-liquid two-phase, mixed powders gradually shrink into numerous spherical aggregates~(Fig.~\ref{fig:growth}(d)). 
+\par crystal nuclei of potassium titanate have been successively generated in a relatively short period, with the spherical particle serving as a growth unit and each flake acting as a small unit~(Fig.~\ref{fig:SEM1}(b)). Simultaneously, the remaining reactant components undergo homogeneous diffusion into the nucleus via molten salt~\cite{KeunWu:2022:PMS}. The precipitation of crystals initiates once the molten salt becomes supersaturated with potassium titanate·(Fig.~\ref{fig:growth}(e) and Fig.~\ref{fig:XRDTep2}). The grains further grow into potassium titanate whiskers as a result of the relative specific surface energies associated with the facets of the crystal, varying wetness degree of molten salt on the crystal surface and anisotropic growth of grain. 
+\par Potassium hexatitanate grows in bundles originally~(Fig.~\ref{fig:growth} (f) and Fig.~\ref{fig:SEM2}(a)). Upon further heating, the crystal growth thereupon follows the serial-parallel growth mechanism~\cite{ASolis:2021:CST,WenqinMo:2020:SSS}~(Fig.~\ref{fig:growth}(g) and Fig.~\ref{fig:SEM2}(b)-(c)). More precisely, the growth of two or multiple PHWs in series or parallel gives rise to spatial dislocations and incongruity in crystallographic orientation. Thus, spatial orientation and crystallographic orientation must be effectively adjusted through rapid diffusion of ions to eliminate the growth steps and bending caused by spatial dislocation~\cite{JillianF:2000:Science,R.Lee:1998:Science}, ultimately, columnar whiskers of integrated crystallography are obtained~(Fig.~\ref{fig:growth}(h)). 
+
+%Based on the XRD and electron microscopy analyses, as well as the theory of crystal formation, the formation of KTO whiskers in molten KCl can be described in three stages: nucleation, diffusion reaction, and creep disintegration. The disintegration growth mechanism of PHWs is illustrated in Fig.~\ref{fig:noname}.
+
+%As the calcination temperature increases, \ce{K2O} particles, resulting from the decomposition of \ce{K2CO3}, dissolve into the molten KCl, forming a liquid phase matrix. \ce{TiO2}, however, does not dissolve in molten alkali chlorides~\cite{Francesca:2010:JECS}. Through mass transfer in the liquid phase, [K] and [O] atoms diffuse at different rates toward dispersed \ce{TiO2} particles, which are templated by the molten KCl. These atoms envelop the \ce{TiO2} particles, and due to the shrinkage of the liquid phase and the surface energy of the solid-liquid interface, the mixed powders gradually form spherical aggregates.
+
+%Crystal nuclei of potassium titanate begin to form in a relatively short time, with each spherical particle serving as a growth unit and each \ce{TiO2} flake as a small unit. Simultaneously, the remaining reactants diffuse homogeneously into the nuclei via the molten salt. Once the molten salt becomes supersaturated with potassium titanate, crystal precipitation begins. The grains grow into potassium titanate whiskers due to the specific surface energies of the crystal facets, varying degrees of wetting by the molten salt, and the anisotropic growth of the grains.
+
+%Initially, potassium hexatitanate whiskers grow in bundles. Upon further heating, the crystal growth follows a Serial-Parallel mechanism. In this process, the growth of two or more PHWs whiskers in series or parallel leads to spatial dislocations and mismatches in crystallographic orientation. To eliminate these growth steps and bending caused by spatial dislocation, rapid ion diffusion adjusts both spatial and crystallographic orientations, resulting in columnar whiskers with integrated crystallography.
+
+%When whisker growth is constrained by limited space, significant growth stress develops near the interface. This stress causes bundled whiskers to disintegrate into individual single whiskers.
+%\begin{figure}
+%	\centering
+%	\includegraphics[width=1\linewidth]{img/reflectivity1}
+%	\caption{The reflectivity of \ce{K2Ti6O13} in the wavelength 250–2500 nm and the curve of (Kubelka Munk*E)$^\frac{1}{2}$ versus E for estimating the energy band gap of \ce{K2Ti6O13}.}\label{fig:reflectivity1}
+%\end{figure}
+%
+%\begin{figure}[pos=h!]
+%	\centering
+%	\includegraphics[scale=1]{img/KM.png}
+%	\caption{Kubelka-Munk curves across various intervals of infrared reflectivity.}\label{fig:KM.png}
+%\end{figure}
+
+\begin{figure*}[pos=hbtp!]
+	\centering
+	\subfigure[]{\label{fig:reflectivity1}\includegraphics[scale=1]{img/reflectivity1}}
+    \subfigure[]{\label{fig:KM.png}\includegraphics[scale=1.06]{img/KM.png}}
+	\caption{(a) The reflectivity of \ce{K2Ti6O13} in the wavelength 250–2500 nm and the curve of (Kubelka Munk*E)$^\frac{1}{2}$ versus E for estimating the band gap of \ce{K2Ti6O13}. (b) Kubelka-Munk curves across various intervals of infrared reflectivity.}
+\end{figure*}
+
+\subsection{Theoretical analysis of reflectivity}
+The reflectivity of \ce{K2Ti6O13} calcined at 800°C, measured across the 250-2500 nm wavelength range, is shown in Fig.~\ref{fig:reflectivity1}. The inset displays the plot of (Kubelka-Munk$\cdot$E)$^{\frac{1}{2}}$ versus E, used to estimate the band gap. The results indicate that the average reflectivity exceeds 95\% in the near-infrared wavelength range. 
+
+\par
+%\ce{K2Ti6O13}的高近红外反射率可以通过Kubelka-Munk方程提供解释。Kubelka and Munk implies
+The high near-infrared reflectivity of PHWs can be elucidated by the Kubelka-Munk equation. Kubelka and Munk model implies:
+\begin{eqnarray}\label{eq:KM}
+	\frac{K}{S}=\frac{(1-R)^2}{2R}
+\end{eqnarray}
+%where K and S are the K-M absorption and scattering coefficients respectively.对于半导体来说，主要的吸收机制是由能带中跃迁引起的，吸收系数可按以下形式写出
+where $K$ and $S$ are the K-M absorption and scattering coefficients, respectively~\cite{Milosevic:2002:ASR}.The main absorption mechanism in semiconductors arises from a transition within the energy band, and the absorption coefficient can be expressed as follows~\cite{PKBasu:1997:OXFORD}: 
+\begin{eqnarray}\label{eq:alpha}
+	\alpha(E)\propto\frac{(E-E_g)^p}{E}
+\end{eqnarray}
+%其中，指数 p 取决于半导体材料的带状结构，PHWs属于间接带隙，因此p取值为1/2【Salmon】，而 Eg 是光带隙能参数，定义为半导体材料的带状结构与光带隙能之间的能量差。由于K 和 S 取决于材料的固有吸收系数 α 和散射系数 s【36】
+where the exponent $p$ depends on the band structure of the semiconductor material, the PHWs exhibits an indirect band gap, thus $p$ is equal to $\frac{1}{2}$~\cite{Fumiaki:2009:ACBE}. $Eg$ is an important parameter called the optical band gap energy and defined as the energy difference between the bottom of the conduction band and the top of the valence band. Since $K$ and $S$ depend on the intrinsic absorption $\alpha$ and scattering $s$ coefficients of the material such that~\cite{LiYang:2004:JOSAA}:
+\begin{eqnarray}\label{eq:ks}
+	\frac{\alpha}{s}\propto\frac{K}{S}
+\end{eqnarray}
+%一旦测量出漫反射，公式 (1) 就会得出 K-M 吸收系数和散射系数之比，结合公式 
+%(1)-(3)，并考虑到散射系数与能量的幂律关系，即散射系数 s∝Eq（其中 q=2 或 4）【ref】，可以把公式1写成
+The ratio of the K-M absorption coefficient to the scattering coefficient can be obtained by utilizing equations~\eqref{eq:KM} after measuring the diffuse reflection. By incorporating equations ~\eqref{eq:alpha}-\eqref{eq:ks} and considering the power law relationship between the scattering coefficient and energy, i.e., s$\propto$Eq (where q=2 or 4)~\cite{Salmon:2022:SSC}, The equations~\eqref{eq:KM} can be expressed as:
+\begin{eqnarray}
+	(F(R)*E)^\frac{1}{2}=-A* E_g + A*E
+\end{eqnarray}
+%其中， A is a proportionality constant independent of the photon energy。通过最小二乘估计拟合上述方程，我们得到估计结果为
+where $A$ is a proportionality constant independent of the photon energy. The above equation is fitted using the least square estimation, yielding the estimated result as:
+\begin{eqnarray}
+	(F(R)*E)^\frac{1}{2}=-164.39+50.39*E
+\end{eqnarray}
+%拟合方程的调整r方为0.973，意味着具有较好的拟合优度。令$(F(R)*E)^\frac{1}{2}=0$,解得与x轴的截距为$164.39/50.39=3.26$eV. 
+The adjusted R-squared value of the regression equation is 0.973, indicating a high degree of goodness of fit. Solving the equation $(F(R)*E)^\frac{1}{2}=0$ yields a solution with an x-intercept at 164.39/50.39 = 3.26 eV. Therefore, The band gap of the \ce{K2Ti6O13} whiskers was determined to be 3.26 eV . According to Fresnel's formula and band theory~\cite{Ariel:2014:JOSAB}, the band gap of the prepared whiskers does not fall within the 0.5–1.8 eV range, which corresponds to the near-infrared region. As a result, high reflectivity in the near-infrared spectrum is achieved.
+
+%根据KM方程，我们绘制了图3，反应了K/S与R之间的关系，显示其在[0,1]是严格单调递减的函数，当R=0.95时，K/S的值为0.0013，表明较高的红外反射率导致了较低的K/S，进而降低其吸收率，增加其散射率，从而产生的隔热效果.第四部分将其作为隔热涂层的实验结果验证了这个结论。
+According to the K-M equation, which illustrates the inverse relationship between ${K}/{S}$ and $R$ as depicted in Fig.~\ref{fig:KM.png}. demonstrates a strictly monotonically decreasing function within the interval [0,1]. When R=0.95, the value of ${K}/{S}$ is 0.0013, indicating that a higher infrared reflectivity results in a lower ${K}/{S}$ ratio, thereby reducing its absorption rate and increasing its scattering rate, consequently resulting in enhanced thermal insulation.The conclusion is further validated through experimental results of thermal insulation coating in Section~\ref{sec:coating}.
+
+\subsection{Thermal stability of PHWs whiskers}
+\begin{figure}
+	\centering
+	\includegraphics[scale=1]{img/XRDTep3}
+	\caption{XRD patterns of PHWs heat-treated at different temperatures.}\label{fig:XRDTep3}
+\end{figure}
+\begin{figure*}
+	\centering
+	\includegraphics[width=0.667\linewidth]{img/SEM3}
+	\caption{SEM images of PHWs heat-treated at different temperatures,  (a)1100°C, (b)1200°C, (c)1300°C, (d)1400°C.}\label{fig:SEM3}
+\end{figure*}
+
+%考察热稳定性（分解温度）
+Fig.~\ref{fig:XRDTep3} illustrates the evolution of crystalline phase and morphology of PHWs heat-treated at 1000°C, 1100°C, 1200°C and 1400°C for 2 hours. At 1100°C, 1200°C and 1300°C, the dominant phase remains \ce{K2Ti6O13} (JCPDS No.74-0275). However, when the calcination temperature is increased to 1400°C, the diffraction peaks of \ce{K2Ti6O13} disappear, replaced by \ce{TiO2}. 
+
+
+
+The corresponding SEM images in Fig.~\ref{fig:SEM3} reveal significant morphological changes in the PHWs with increasing calcination temperature from 1000°C to 1400°C. At 1100°C and 1200°C, the whiskers exhibit slight morphological changes, with the quadrangular prisms becoming less distinct, and the ends showing signs of passivation (Fig.~\ref{fig:SEM3}(a)-(b)). When heat-treated at 1300°C, the whiskers begin to agglomerate due to the edge effect, causing the edges and corners to become less defined, as shown in Fig.~\ref{fig:SEM3}(c). At 1400°C, the \ce{K2Ti6O13} phase fully transforms into bulk \ce{TiO2}~(Fig.~\ref{fig:SEM3}(d)), confirmed by the XRD results in Fig.~\ref{fig:XRDTep3}. These experimental results indicate that the thermal decomposition temperature range of PHWs is between 1300°C and 1400°C.
+
+
+%温度升高对质量的影响：考察热分解温度
+The thermal stability of the prepared PHWs was evaluated using TG-DSC analysis, with the results shown in Fig.~\ref{fig:TGDSC2}. The TG curve indicates a slight weight loss of about 0.6\% between 30 and 450°C, likely due to the vaporization of residual water. An exothermic peak observed between 800 and 1100°C corresponds to the crystalline growth process. As the temperature rises, a pronounced endothermic peak appears around 1375°C on the DSC curve, signifying the thermal decomposition of the PHWs. This finding is further supported by the XRD patterns of Fig.~\ref{fig:XRDTep3}  and SEM images of Fig.~\ref{fig:SEM3}(d).
+
+\begin{figure*}[pos=hbtp!]
+	\centering
+	\subfigure[]{\label{fig:TGDSC2}\includegraphics[scale=1]{img/TGDSC2}}
+	\subfigure[]{\label{fig:reflectivity2}\includegraphics[scale=1]{img/reflectivity2}}
+	\caption{(a) TG-DSC curve of PHWs obtained at 800°C.  (b) The reflectivity of PHWs in the wavelength range of 250-2500 nm after heat treatment at various temperatures.}
+\end{figure*}
+
+
+%\begin{figure}[pos=h!]
+%	\centering
+%	\includegraphics[width=\linewidth]{img/deltat}
+%	\caption{Histograms depicting the temperature difference between the hot and cold surfaces of samples subjected to various treatments at various temperatures.}\label{fig:del}
+%\end{figure}
+%
+%\begin{figure}[pos=h!]
+%	\centering
+%	\includegraphics[scale=1]{img/vio.png}
+%	\caption{Violin plots depicting the distribution of temperature differences on the hot and cold surfaces of samples subjected to various treatments.}\label{fig:vio}
+%\end{figure}
+
+
+
+%不同温度下热处理的PHWs的反射率，都超过95%
+The reflectivity data for PHWs across the 250 to 2500 nm wavelength range is shown in Fig.~\ref{fig:reflectivity1}, with the reflectivities of PHWs heat-treated at different temperatures presented in Fig.~\ref{fig:reflectivity2}. The near-infrared reflectivity of both the as-prepared and heat-treated PHWs remains largely unaffected. This indicates that the high reflectivities in the near-infrared wavelength range of PHWs treated at different temperature are stable, with all average values exceeding 95\%.
+
+
+\subsection{Application of PHWs in thermal insulation coating}\label{sec:coating}
+%PHWs热绝缘涂层的热表面温差(现象--直方图)先现象-再理论-意义
+The thermal insulation performance of the composite coating was evaluated using plate thermal conductivity method, with the coated surface maintained at a high temperature and the uncoated surface kept cold. The temperature differences between the hot and cold surfaces of the PHWs thermal insulation coating are shown in Fig.~\ref{fig:del}. The PHWs coating demonstrates a greater temperature difference compared to uncoated and blank coated samples. Specifically, when the coating is applied at 300°C, 600°C, and 900°C, the temperature differences between the hot and cold surfaces are 88.4°C, 146.4°C, and 188.5°C, respectively. In contrast, without any coating, the temperature differences are 41.8°C, 78°C, and 130.9°C at these same temperatures. For the blank coating, the differences are 56.5°C, 78.9°C, and 122.4°C at 300°C, 600°C, and 900°C, respectively.
+
+%现象 小提琴图
+We further investigated the thermal insulation performance by comparing the temperature differences across three different temperatures in samples coated with PHWs against uncoated and blank-coated controls. This comparison was visualized using violin plots in Fig.~\ref{fig:vio}. The results demonstrated that the experimental group, with the PHWs coating, exhibited higher mean temperature differences between the hot and cold surfaces, indicating a enhancement in thermal insulation. It is worth emphasizing that the temperature difference distribution of the three experimental groups exhibited a skewed pattern. However, the PHWs coating displayed a negatively skewed distribution, indicating that higher temperature differences were concentrated in the elevated temperature region, suggesting an enhanced insulation effect of the PHWs coating at high temperatures. Conversely, both uncoated and blank coatings of the two control groups demonstrated a positively skewed distribution, signifying that larger temperature differences were concentrated in the middle and lower temperature regions.
+
+%尽管PHWs涂层的实验组温差的均值大于两个对照组，但是我们想明确这种差异是否具有统计意义上的显著性。为了回答这个问题，我们将PHWs涂层组和其它两个对照组进行配对t检验，计算如下t统计量：
+Although the mean temperature difference in the group treated with PHWs coating was found to be higher compared to that in the two control groups, we aimed to determine its statistical significance. To address this query, a paired T-test was conducted between the PHWs coating group and the other two control groups, resulting in calculation of the following T-statistic:
+\begin{eqnarray}
+	T=\frac{m}{S/\sqrt{n}},
+\end{eqnarray}
+where $m$ is the mean of the sample difference, $n$ is the number of samples, and $S$ is the standard deviation of the sample difference. The T-value for the PHWs coating group compared to the blank coating group is 19.37, and compared to the uncoated group is 10.06. The mean value of the PHWs coating group was significantly higher than that of the control group at a 0.01 significance level. These results indicate that the PHWs coating offers superior thermal insulation compared to the control groups.
+
+\begin{table*}[pos=!h]
+	\centering
+	\caption{Thermal performance data of thermal insulation coating.}\label{tab:1}
+	\resizebox{1\textwidth}{!}{
+		\begin{tabular}{cccc}
+			\toprule[1.3pt]
+			Temperature
+			(℃) & Thermal Diffusion  Coefficient (m/s$^2$)& Heat Conductivity Coefficient
+			(W/m$^{-1}$·K$^{-1}$)&Heat Capacity(J/g/K)\\ % Table header row
+			\midrule
+			200& 0.263& 0.357&0.654 \\
+			400& 0.184&  0.209&0.547\\
+			600& 0.164&  0.177&0.520\\
+			800& 0.184&  0.366&0.959\\
+			900& 0.196& 0.569&1.394\\
+			\bottomrule[1.5pt]
+		\end{tabular}
+	}
+\end{table*}
+ 
+ The thermal performance data, presented in Table~\ref{tab:1}, demonstrate that the thermal conductivity of the PHWs coating ranges from 0.177 to 0.569 W/(m·K) within the temperature range of 200-900°C. Additionally, the thermal diffusion coefficient exhibits a range of 0.164 to 0.263 m/s$^2$ at temperatures ranging from 200 to 900°C.The PHWs coating exhibits excellent thermal insulation performance primarily can be attributed to two key factors. The thermal conductivity of PHWs is relatively low, particularly in the high temperature range~\cite{ZhaoGuojing:2024:CST}. Furthermore, PHWs exhibits a high level of near-infrared reflectivity. According to the Kubelka–Munk equation, the addition of PHWs to the coating enhances the probability of interaction between functional particles in the composite coating and infrared photons, leading to an increased scattering rate and reflectivity. Consequently, this contributes to an improvement in the infrared reflectivity of the composite coating. 
+
+\par This finding not only validates the potential of PHWs as an effective thermal insulation coating but also provides strong support for its application prospects. In conclusion, the comprehensive experimental results and statistical analyses underscore the significant advantage of PHWs in enhancing thermal insulation performance. This advantage effectively increases the temperature difference between hot and cold surfaces, offering valuable insights for further research and applications in related fields.
+%\begin{figure}[pos=h!]
+%	\centering
+%	\includegraphics[width=\linewidth]{img/2}
+%	\caption{The temperature difference between the hot and cold surfaces of the PHWs whisker insulation coating.}\label{fig:del2}
+%%\end{figure}
+
+\begin{figure*}[pos=h!]
+	\centering
+	\subfigure[]{\label{fig:del}\includegraphics[width=0.495\textwidth]{img/deltat}}
+	\subfigure[]{\label{fig:vio}\includegraphics[width=0.495\textwidth]{img/vio}}
+	\caption{(a) Histograms depict the temperature difference between the hot and cold surfaces of samples subjected to various treatments at various temperatures. (b) Violin plots depict the distribution of temperature differences on the hot and cold surfaces of samples subjected to various treatments.}
+\end{figure*}
+\section{Conclusion}
+We successfully synthesized PHWs using the flux method at calcination temperatures ranging from 725°C to 1100°C. Our study confirmed that the growth of PHWs in \ce{KCl} molten salts follows a series-parallel mechanism. This work introduces a more efficient method for synthesizing PHWs at lower temperatures in the flux, which not only conserves energy but also preserves the whiskers' exceptional thermal properties.The PHWs exhibited thermal decomposition at approximately 1375°C, with \ce{TiO2} formation occurring at 1400°C. Despite undergoing heat treatment, the PHWs maintained a consistent average near-infrared reflectivity exceeding 95\% within the 250-2500 nm range, demonstrating stability across various thermal conditions. The combination of high temperature stability and high near-infrared reflectivity makes PHWs highly effective for high temperature insulation application. These findings suggest that PHWs synthesized via the flux method hold significant potential for use in infrared insulation materials, especially in high-temperature environments.
+
+\printcredits %输出贡献声明
+\normalem
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper. 
+
+\section*{Acknowledgments}
+
+We greatly appreciate the funding of the Scientific and Technological Research Program of Chongqing Municipal Education Commission ( Nos.KJQN202101343, KJQN2021 01323, HZ2021013) and the Natural Science Foundation of Chongqing (Nos.cstc2022ycjh-bgzxm0168).
+
+
+
+%% Loading bibliography style file
+%\bibliographystyle{model1-num-names}
+
+%=====================参考文献文档类型设置   =====================
+%https://blog.csdn.net/zjc910997316/article/details/117418402/
+\bibliographystyle{unsrt} %参考文献的输出方式
+\bibliography{refs.bib} %指定参考文献的文件名称
+
+% Biography
+
+% Here goes the biography details.
+%\endbio
+%\bio{img/sem.png}
+% Here goes the biography details.
+%\endbio
+
+\end{document}
+
