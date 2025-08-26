@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.8.14)  8 AUG 2025 15:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.8.14)  26 AUG 2025 23:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1195,48 +1195,48 @@ File: t1zi4.fd 2018/01/14 T1/zi4 (Inconsolata)
 LaTeX Font Info:    Font shape `T1/zi4/m/n' will be
 (Font)              scaled to size 6.80005pt on input line 119.
 
-Underfull \hbox (badness 1460) in paragraph at lines 125--126
+Underfull \hbox (badness 1460) in paragraph at lines 126--127
 \T1/stix/m/n/10 ucts with poor crys-tallinity and dis-persibil-ity [[]]. Al-
  []
 
 
-Underfull \hbox (badness 1960) in paragraph at lines 125--126
+Underfull \hbox (badness 1960) in paragraph at lines 126--127
 [][][][][][][][][]$ \T1/stix/m/n/10 whiskers, it re-quires high pres-sure, com-
 plex
  []
 
 
-Underfull \hbox (badness 1107) in paragraph at lines 125--126
+Underfull \hbox (badness 1107) in paragraph at lines 126--127
 \T1/stix/m/n/10 whiskers with con-trolled size and crys-tallinity at lower
  []
 
 
-Underfull \hbox (badness 1168) in paragraph at lines 127--128
+Underfull \hbox (badness 1168) in paragraph at lines 128--129
 \T1/stix/m/n/10 whiskers with lengths of 12-35 $\LS1/stix/m/it/10 ^^Vm$ \T1/sti
 x/m/n/10 at 900-1000\TS1/stix/m/n/10 °\T1/stix/m/n/10 C us-
  []
 
 
-Underfull \hbox (badness 1253) in paragraph at lines 127--128
+Underfull \hbox (badness 1253) in paragraph at lines 128--129
 []$ \T1/stix/m/n/10 as fluxes at 1100\TS1/stix/m/n/10 °\T1/stix/m/n/10 C to syn
 -the-size $[][][][][][][][][]$ and
  []
 
 LaTeX Font Info:    Trying to load font information for T1+cmss on input line 1
-29.
+30.
 (d:/software/texlive/2024/texmf-dist/tex/latex/base/t1cmss.fd
 File: t1cmss.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 ) [1
 
 {d:/software/texlive/2024/texmf-dist/fonts/enc/dvips/inconsolata/i4-t1-0.enc}{d
 :/software/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
-Overfull \hbox (8.51552pt too wide) in paragraph at lines 129--130
+Overfull \hbox (8.51552pt too wide) in paragraph at lines 130--131
 \T1/stix/m/n/10 differential scan-ning calorime-try (TG-DSC). The near-infrared
 
  []
 
 
-Overfull \hbox (6.05553pt too wide) in paragraph at lines 129--130
+Overfull \hbox (6.05553pt too wide) in paragraph at lines 130--131
 \T1/stix/m/n/10 the po-ten-tial ap-pli-ca-tion of these whiskers in high-temper
 ature
  []
@@ -1244,15 +1244,15 @@ ature
 <img/coating.png, id=78, 346.799pt x 64.99449pt>
 File: img/coating.png Graphic file (type png)
 <use img/coating.png>
-Package pdftex.def Info: img/coating.png  used on input line 133.
+Package pdftex.def Info: img/coating.png  used on input line 134.
 (pdftex.def)             Requested size: 469.78192pt x 88.0472pt.
 
-Underfull \hbox (badness 1515) in paragraph at lines 155--156
+Underfull \hbox (badness 1515) in paragraph at lines 156--157
 \T1/stix/m/n/10 croscopy (FE-SEM, Nova400 NanoSEM, FEI Com-pany,
  []
 
 
-Overfull \hbox (0.23045pt too wide) in paragraph at lines 155--156
+Overfull \hbox (0.23045pt too wide) in paragraph at lines 156--157
 \T1/stix/m/n/10 USA), re-spec-tively. Ther-mo-gravime-try and dif-fer-en-tial s
 can-
  []
@@ -1260,36 +1260,36 @@ can-
 <img/TGDSC1.png, id=81, 240.6591pt x 145.86494pt>
 File: img/TGDSC1.png Graphic file (type png)
 <use img/TGDSC1.png>
-Package pdftex.def Info: img/TGDSC1.png  used on input line 161.
+Package pdftex.def Info: img/TGDSC1.png  used on input line 162.
 (pdftex.def)             Requested size: 244.77948pt x 148.36183pt.
 <img/XRDTep.png, id=82, 234.8775pt x 144.54pt>
 File: img/XRDTep.png Graphic file (type png)
 <use img/XRDTep.png>
-Package pdftex.def Info: img/XRDTep.png  used on input line 162.
+Package pdftex.def Info: img/XRDTep.png  used on input line 163.
 (pdftex.def)             Requested size: 244.77948pt x 150.6334pt.
 <img/SEM1.png, id=83, 695.53812pt x 328.85275pt>
 File: img/SEM1.png Graphic file (type png)
 <use img/SEM1.png>
-Package pdftex.def Info: img/SEM1.png  used on input line 173.
+Package pdftex.def Info: img/SEM1.png  used on input line 174.
 (pdftex.def)             Requested size: 494.50888pt x 233.8032pt.
 LaTeX Font Info:    Trying to load font information for TS1+cmss on input line 
-174.
+175.
 (d:/software/texlive/2024/texmf-dist/tex/latex/base/ts1cmss.fd
 File: ts1cmss.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 ) [2 <./img/coating.png>]
-Underfull \hbox (badness 1286) in paragraph at lines 184--185
+Underfull \hbox (badness 1286) in paragraph at lines 185--186
 \T1/stix/m/n/10 in Fig. [][]2(b)[][]. $[][][][][][][][][]$ phase was not ob-ser
 ved in the
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 184--185
+Underfull \hbox (badness 1371) in paragraph at lines 185--186
 \T1/stix/m/n/10 also dis-cernible, con-firm-ing the suc-cess-ful syn-the-sis of
 
  []
 
 
-Underfull \hbox (badness 1067) in paragraph at lines 184--185
+Underfull \hbox (badness 1067) in paragraph at lines 185--186
 \T1/stix/m/n/10 pa-ram-e-ters for $[][][][][][][][][]$ were cal-cu-lated as a=1
 5.5820
  []
@@ -1300,26 +1300,26 @@ c} <./img/TGDSC1.png (PNG copy)> <./img/XRDTep.png (PNG copy)> <./img/SEM1.png>
 <img/growth.png, id=118, 1156.32pt x 303.534pt>
 File: img/growth.png Graphic file (type png)
 <use img/growth.png>
-Package pdftex.def Info: img/growth.png  used on input line 195.
+Package pdftex.def Info: img/growth.png  used on input line 196.
 (pdftex.def)             Requested size: 484.61658pt x 127.21014pt.
 <img/XRDTep2.png, id=119, 234.8775pt x 144.54pt>
 File: img/XRDTep2.png Graphic file (type png)
 <use img/XRDTep2.png>
-Package pdftex.def Info: img/XRDTep2.png  used on input line 201.
+Package pdftex.def Info: img/XRDTep2.png  used on input line 202.
 (pdftex.def)             Requested size: 234.87692pt x 144.53963pt.
 <img/SEM2.png, id=120, 695.53812pt x 161.51617pt>
 File: img/SEM2.png Graphic file (type png)
 <use img/SEM2.png>
-Package pdftex.def Info: img/SEM2.png  used on input line 207.
+Package pdftex.def Info: img/SEM2.png  used on input line 208.
 (pdftex.def)             Requested size: 494.50888pt x 114.83253pt.
 
-Underfull \hbox (badness 1028) in paragraph at lines 219--220
+Underfull \hbox (badness 1028) in paragraph at lines 220--221
 []\T1/stix/m/n/10 As the cal-cin-ing tem-per-a-ture in-creas-ing, $[][][][]$ pa
 r-ti-
  []
 
 
-Overfull \hbox (3.43544pt too wide) in paragraph at lines 221--222
+Overfull \hbox (3.43544pt too wide) in paragraph at lines 222--223
 []\T1/stix/m/n/10 Potassium hex-ati-tanate grows in bun-dles orig-i-nally (Fig.
  [][]4[][]
  []
@@ -1327,27 +1327,27 @@ Overfull \hbox (3.43544pt too wide) in paragraph at lines 221--222
 <img/reflectivity1.png, id=140, 225.9642pt x 140.80605pt>
 File: img/reflectivity1.png Graphic file (type png)
 <use img/reflectivity1.png>
-Package pdftex.def Info: img/reflectivity1.png  used on input line 246.
+Package pdftex.def Info: img/reflectivity1.png  used on input line 247.
 (pdftex.def)             Requested size: 225.96364pt x 140.8057pt.
 <img/KM.png, id=141, 234.8775pt x 144.54pt>
 File: img/KM.png Graphic file (type png)
 <use img/KM.png>
-Package pdftex.def Info: img/KM.png  used on input line 247.
+Package pdftex.def Info: img/KM.png  used on input line 248.
 (pdftex.def)             Requested size: 248.96896pt x 153.21164pt.
 [4 <./img/growth.png (PNG copy)> <./img/XRDTep2.png>] [5 <./img/SEM2.png> <./im
 g/reflectivity1.png (PNG copy)> <./img/KM.png>]
 <img/XRDTep3.png, id=195, 224.88016pt x 140.9265pt>
 File: img/XRDTep3.png Graphic file (type png)
 <use img/XRDTep3.png>
-Package pdftex.def Info: img/XRDTep3.png  used on input line 290.
+Package pdftex.def Info: img/XRDTep3.png  used on input line 291.
 (pdftex.def)             Requested size: 224.8796pt x 140.92615pt.
 <img/SEM3.png, id=196, 463.69208pt x 327.39764pt>
 File: img/SEM3.png Graphic file (type png)
 <use img/SEM3.png>
-Package pdftex.def Info: img/SEM3.png  used on input line 295.
+Package pdftex.def Info: img/SEM3.png  used on input line 296.
 (pdftex.def)             Requested size: 329.8411pt x 232.88857pt.
 
-Underfull \hbox (badness 1603) in paragraph at lines 300--301
+Underfull \hbox (badness 1603) in paragraph at lines 301--302
 \T1/stix/m/n/10 mor-phol-ogy of PHWs heat-treated at 1000\TS1/stix/m/n/10 °\T1/
 stix/m/n/10 C, 1100\TS1/stix/m/n/10 °\T1/stix/m/n/10 C,
  []
@@ -1355,15 +1355,15 @@ stix/m/n/10 C, 1100\TS1/stix/m/n/10 °\T1/stix/m/n/10 C,
 <img/TGDSC2.png, id=206, 239.57504pt x 145.5036pt>
 File: img/TGDSC2.png Graphic file (type png)
 <use img/TGDSC2.png>
-Package pdftex.def Info: img/TGDSC2.png  used on input line 312.
+Package pdftex.def Info: img/TGDSC2.png  used on input line 313.
 (pdftex.def)             Requested size: 239.57445pt x 145.50323pt.
 <img/reflectivity2.png, id=207, 228.1323pt x 140.6856pt>
 File: img/reflectivity2.png Graphic file (type png)
 <use img/reflectivity2.png>
-Package pdftex.def Info: img/reflectivity2.png  used on input line 313.
+Package pdftex.def Info: img/reflectivity2.png  used on input line 314.
 (pdftex.def)             Requested size: 228.13173pt x 140.68524pt.
 
-Underfull \hbox (badness 1540) in paragraph at lines 338--339
+Underfull \hbox (badness 1540) in paragraph at lines 339--340
 \T1/stix/m/n/10 coat-ing was eval-u-ated us-ing plate ther-mal con-duc-tiv-ity
  []
 
@@ -1372,26 +1372,26 @@ opy)> <./img/reflectivity2.png (PNG copy)>]
 <img/deltat.png, id=237, 234.8775pt x 144.54pt>
 File: img/deltat.png Graphic file (type png)
 <use img/deltat.png>
-Package pdftex.def Info: img/deltat.png  used on input line 381.
+Package pdftex.def Info: img/deltat.png  used on input line 382.
 (pdftex.def)             Requested size: 244.77948pt x 150.6334pt.
 <img/vio.png, id=238, 234.8775pt x 144.54pt>
 File: img/vio.png Graphic file (type png)
 <use img/vio.png>
-Package pdftex.def Info: img/vio.png  used on input line 382.
+Package pdftex.def Info: img/vio.png  used on input line 383.
 (pdftex.def)             Requested size: 244.77948pt x 150.6334pt.
 
-Overfull \hbox (2.76553pt too wide) in paragraph at lines 386--387
+Overfull \hbox (2.76553pt too wide) in paragraph at lines 387--388
 []\T1/stix/m/n/10 We suc-cess-fully syn-the-sized PHWs us-ing the flux method
  []
 
 
-Underfull \hbox (badness 1571) in paragraph at lines 386--387
+Underfull \hbox (badness 1571) in paragraph at lines 387--388
 \T1/stix/m/n/10 1400\TS1/stix/m/n/10 °\T1/stix/m/n/10 C. De-spite un-der-go-ing
  heat treat-ment, the PHWs
  []
 
 
-Underfull \hbox (badness 1028) in paragraph at lines 386--387
+Underfull \hbox (badness 1028) in paragraph at lines 387--388
 \T1/stix/m/n/10 ex-ceed-ing 95% within the 250-2500 nm range, demon-
  []
 
